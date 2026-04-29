@@ -8,6 +8,8 @@ PLATE treats aerospace tooling as an operational readiness system. Final assembl
 
 The Surge War Room is a director-level command surface for that authority.
 
+<img width="1717" height="954" alt="Screenshot 2026-04-29 at 6 39 12 PM" src="https://github.com/user-attachments/assets/f0c343bf-9a99-477e-85c3-3474b1cbd8aa" />
+
 ## Core Claim
 
 The decisive question during a defense manufacturing surge is not “can we build more units?” It is:

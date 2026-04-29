@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PLATE Chronological Tectonics</title>
+    <link rel="stylesheet" href="tectonics.css">
+  </head>
+  <body>
+    <main class="tectonic-app" aria-label="PLATE Chronological Tectonics">
+      <header class="index-header">
+        <div class="mark">PLATE</div>
+        <div>
+          <p class="micro">CoVe Release Chronograph / Final Assembly Tooling</p>
+          <h1>Chronological Tectonics For Surge Release Authority</h1>
+        </div>
+        <div class="header-metrics" aria-label="Readiness metrics">
+          <span><b id="metricReadiness">71</b> readiness</span>
+          <span><b id="metricBlocked">02</b> blockers</span>
+          <span><b id="metricGap">-21%</b> takt gap</span>
+        </div>
+      </header>
+
+      <section class="control-band" aria-label="Timeline controls">
+        <button class="phase-tab active" type="button" data-phase="baseline">00 Baseline</button>
+        <button class="phase-tab" type="button" data-phase="surge">01 Surge Exposure</button>
+        <button class="phase-tab" type="button" data-phase="review">02 Release Review</button>
+        <button class="phase-tab" type="button" data-phase="recovery">03 Recovery Cut</button>
+        <button class="phase-tab plotter" id="plotter" type="button">Run Plotter</button>
+      </section>
+
+      <section class="chronograph" aria-label="Tooling release timeline">
+        <aside class="lane-index" aria-label="Tool lanes">
+          <div class="index-cell axis-title">Tooling Strata</div>
+          <div id="laneButtons"></div>
+        </aside>
+
+        <div class="timeline-viewport" id="timelineViewport">
+          <div class="timeline-canvas" id="timelineCanvas">
+            <div id="taxonomyLayer"></div>
+            <div class="time-axis" id="timeAxis"></div>
+
+            <div class="guide-line" id="guideLine"></div>
+            <div class="annotation" id="annotation">
+              <p class="micro">Selected Evidence Block</p>
+              <h2 id="annotationTitle">Assembly Jig / Datum Continuity</h2>
+              <p id="annotationBody">Design datum A/B/C remains traceable through hard stops and tracker frame.</p>
+            </div>
+            <div id="timelineRows"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-register" aria-label="Selected release detail">
+        <div>
+          <p class="micro">Current Selection</p>
+          <h2 id="selectedTitle">Assembly Jig / Datum Continuity</h2>
+        </div>
+        <p id="selectedBody">Design datum A/B/C remains traceable through hard stops and tracker frame.</p>
+        <div class="status-register">
+          <span id="selectedScore">Verified</span>
+          <span id="selectedPhase">Phase: Baseline</span>
+          <span id="selectedTool">Tool: Assembly Jig</span>
+        </div>
+      </section>
+      <section class="release-register" aria-label="Release package and datum lineage">
+        <div>
+          <p class="micro">Datum Lineage</p>
+          <ol class="datum-chain" id="datumChain"></ol>
+        </div>
+        <div>
+          <p class="micro">Release Package</p>
+          <ol class="package-list" id="releasePackage"></ol>
+        </div>
+        <div>
+          <p class="micro">CoVe Claim</p>
+          <p id="selectedClaim">Tool preserves design datum intent.</p>
+        </div>
+      </section>
+      <section class="process-machine" aria-label="Interactive process machine">
+        <div class="machine-control">
+          <p class="micro">Process Machine</p>
+          <h2 id="machineState">Ingest</h2>
+          <div class="machine-buttons">
+            <button type="button" id="simRun">Run</button>
+            <button type="button" id="simPause">Pause</button>
+            <button type="button" id="simStep">Step</button>
+            <button type="button" id="simReset">Reset</button>
+          </div>
+        </div>
+        <div class="machine-event">
+          <p class="micro" id="machineClock">Sim Clock 00</p>
+          <h2 id="machineEvent">Baseline package ingested.</h2>
+          <p id="machineAction">Keep package open for first-article alignment evidence.</p>
+        </div>
+        <div class="agent-register" id="agentGrid" aria-label="Simulation agents"></div>
+        <ol class="sim-log" id="simLog" aria-label="Simulation event log"></ol>
+      </section>
+    </main>
+
+    <script src="plate-data.js"></script>
+    <script src="tectonics.js"></script>
+  </body>
+</html>
